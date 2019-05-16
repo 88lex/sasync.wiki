@@ -3,4 +3,4 @@
 
 [2. sa-gen](https://github.com/88lex/sa-gen)
 
-[3. sa-sync](https://github.com/88lex/sasync)
+[3. sasync](https://github.com/88lex/sasync)
