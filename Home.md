@@ -1,6 +1,6 @@
 Guide to creating service accounts and using them with rclone copy/sync
 
-[1. Setup - Overview](https://github.com/88lex/sasync/wiki/rClone-Server-Side-Sync-with-Multiple-Google-Service-Accounts)
+[1. Setup - Overview](https://github.com/88lex/sasync/wiki/1.-Setup)
 
 [2. sa-gen](https://github.com/88lex/sa-gen)
 
