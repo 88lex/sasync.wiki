@@ -4,7 +4,7 @@ Guide to creating service accounts and using them with rclone copy/sync
 
 [2. sa-gen](https://github.com/88lex/sa-gen)
 
-[3. sasync](https://github.com/88lex/sasync
+[3. sasync](https://github.com/88lex/sasync)
 
 [4. Check rclone mounts](https://github.com/88lex/checkrcmount)
 
